@@ -103,7 +103,8 @@ h1 { font-size: 2.1rem; margin: 4px 0 8px; letter-spacing: -.5px; }
 @media (max-width: 560px) {
   #faltRad.tre { flex-direction: column; }
   #faltRad.tre .falt { flex: 1 1 0; }
-  #faltRad.tre .noter { max-width: 260px !important; }
+  /* six to a row, so a pile of twelve is two rows and fits its short box */
+  #faltRad.tre .noter { max-width: 270px !important; grid-template-columns: repeat(6, minmax(0, 1fr)) !important; }
   .antal { font-size: 1.15rem; bottom: 3px; }
   #fragaOrd { font-size: 1.15rem; }
 }
